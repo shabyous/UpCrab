@@ -2,7 +2,7 @@ services:
   sosyalpulse:
     build: .
     # Ön-derlenmiş GHCR imajı kullanmak isterseniz (1 GB VPS'te Rust derlemeden kaçınmak için):
-    # image: ghcr.io/mustafabayramguven/upcrab:latest
+    # image: ghcr.io/shabyous/upcrab:latest
     image: sosyalpulse:latest
     container_name: sosyalpulse
     restart: unless-stopped
